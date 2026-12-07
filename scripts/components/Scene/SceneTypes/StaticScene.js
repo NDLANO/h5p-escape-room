@@ -1,7 +1,9 @@
 import React from 'react';
 import './StaticScene.scss';
 import NavigationButton, {
-  getIconFromInteraction, getLabelFromInteraction, Icons
+  getIconFromInteraction,
+  getLabelFromInteraction,
+  Icons
 } from '../../Interactions/NavigationButton.js';
 import { H5PContext } from '../../../context/H5PContext.js';
 import { SceneTypes } from '../Scene.js';
@@ -763,8 +765,14 @@ export default class StaticScene extends React.Component {
 
     // Handle move with arrow keys
     const isArrowKey = [
-      'ArrowLeft', 'Numpad4', 'ArrowRight', 'Numpad6',
-      'ArrowUp', 'Numpad8', 'ArrowDown', 'Numpad2'
+      'ArrowLeft',
+      'Numpad4',
+      'ArrowRight',
+      'Numpad6',
+      'ArrowUp',
+      'Numpad8',
+      'ArrowDown',
+      'Numpad2'
     ].includes(event.code);
 
     if (!isArrowKey || this.props.zoomScale === 1) {

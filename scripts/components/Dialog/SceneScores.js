@@ -33,7 +33,8 @@ export default class SceneTotalScores extends React.Component {
    */
   render() {
     const sceneTitle = this.buildSceneTitle(
-      this.props.sceneId, this.props.sceneScores.title
+      this.props.sceneId,
+      this.props.sceneScores.title
     );
 
     const items = [];

@@ -188,7 +188,8 @@ export default class ThreeSixtyScene extends React.Component {
     }
 
     this.props.threeSixty.setCameraPosition(
-      this.preAffordanceCameraPosition.yaw, this.preAffordanceCameraPosition.pitch
+      this.preAffordanceCameraPosition.yaw,
+      this.preAffordanceCameraPosition.pitch
     );
 
     delete this.affordanceCounter;
@@ -742,12 +743,14 @@ export default class ThreeSixtyScene extends React.Component {
           || this.props.isEditingInteraction;
 
       this.addInteractionHotspots(
-        this.props.threeSixty, this.props.sceneParams.interactions
+        this.props.threeSixty,
+        this.props.sceneParams.interactions
       );
 
       if (shouldUpdateInteractionHotspots) {
         this.addInteractionHotspots(
-          this.props.threeSixty, this.props.sceneParams.interactions
+          this.props.threeSixty,
+          this.props.sceneParams.interactions
         );
       }
       // Check if the scene that interactions point to has changed icon type
@@ -777,7 +780,8 @@ export default class ThreeSixtyScene extends React.Component {
 
         if (iconChanged) {
           this.addInteractionHotspots(
-            this.props.threeSixty, this.props.sceneParams.interactions
+            this.props.threeSixty,
+            this.props.sceneParams.interactions
           );
         }
       }

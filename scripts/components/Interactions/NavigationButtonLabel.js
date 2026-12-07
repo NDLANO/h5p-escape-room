@@ -311,11 +311,7 @@ export default class NavigationButtonLabel extends React.Component {
       );
     }
 
-    const overflowChanges = willOverflow(this.props.labelPos,
-      height,
-      this.props.topPosition,
-      this.props.leftPosition,
-      this.props.wrapperHeight);
+    const overflowChanges = willOverflow(this.props.labelPos, height, this.props.topPosition, this.props.leftPosition, this.props.wrapperHeight);
 
     return overflowChanges;
   }

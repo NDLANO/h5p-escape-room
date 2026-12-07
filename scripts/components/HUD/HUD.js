@@ -220,7 +220,8 @@ export default class HUD extends React.Component {
 
     if (scene?.audioType === 'playlist' && scene?.playlist) {
       const playlist = this.getPlaylistFromParent(
-        scene, this.context.params.playlists
+        scene,
+        this.context.params.playlists
       );
       if (playlist != null) {
         props.sceneAudioTrack = playlist.audioTracks;
@@ -237,7 +238,8 @@ export default class HUD extends React.Component {
       this.context.behavior?.playlist
     ) {
       const playlist = this.getPlaylistFromParent(
-        this.context.behavior, this.context.params.playlists
+        this.context.behavior,
+        this.context.params.playlists
       );
       if (playlist != null) {
         props.sceneAudioTrack = playlist.audioTracks;

@@ -39,7 +39,10 @@ export default class ScoreSummary extends React.Component {
   componentDidMount() {
     const totalScores = this.getTotalScores(this.props.scores.sceneScoreCards);
     const scoreBar = new H5P.JoubelScoreBar(
-      totalScores.max, 'label', 'helpText', 'scoreExplanationButtonLabel'
+      totalScores.max,
+      'label',
+      'helpText',
+      'scoreExplanationButtonLabel'
     );
     scoreBar.setScore(totalScores.score);
     scoreBar.appendTo(this.scoreBarDOM.current);

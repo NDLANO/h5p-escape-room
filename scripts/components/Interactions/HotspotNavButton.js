@@ -70,7 +70,8 @@ export default class HotspotNavButton extends React.Component {
       if (canDrag) {
         this.context.threeSixty.startRendering();
         this.context.threeSixty.setCameraPosition(
-          this.state.camPosYaw, this.state.camPosPitch
+          this.state.camPosYaw,
+          this.state.camPosPitch
         );
       }
       else {
